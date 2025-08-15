@@ -1,0 +1,132 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\University\\Semester 5\\C#\\Final\\Project\\Social Media\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AE8D2473-15A4-4CB8-9800-92BB3D086C0F}|Social Media\\Social Media.csproj|f:\\university\\semester 5\\c#\\final\\project\\social media\\social media\\inbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE8D2473-15A4-4CB8-9800-92BB3D086C0F}|Social Media\\Social Media.csproj|solutionrelative:social media\\inbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE8D2473-15A4-4CB8-9800-92BB3D086C0F}|Social Media\\Social Media.csproj|F:\\University\\Semester 5\\C#\\Final\\Project\\Social Media\\social media\\homeframe.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE8D2473-15A4-4CB8-9800-92BB3D086C0F}|Social Media\\Social Media.csproj|solutionrelative:social media\\homeframe.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE8D2473-15A4-4CB8-9800-92BB3D086C0F}|Social Media\\Social Media.csproj|F:\\University\\Semester 5\\C#\\Final\\Project\\Social Media\\social media\\homeframe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE8D2473-15A4-4CB8-9800-92BB3D086C0F}|Social Media\\Social Media.csproj|solutionrelative:social media\\homeframe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE8D2473-15A4-4CB8-9800-92BB3D086C0F}|Social Media\\Social Media.csproj|F:\\University\\Semester 5\\C#\\Final\\Project\\Social Media\\social media\\inbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE8D2473-15A4-4CB8-9800-92BB3D086C0F}|Social Media\\Social Media.csproj|solutionrelative:social media\\inbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE8D2473-15A4-4CB8-9800-92BB3D086C0F}|Social Media\\Social Media.csproj|F:\\University\\Semester 5\\C#\\Final\\Project\\Social Media\\social media\\inbox.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE8D2473-15A4-4CB8-9800-92BB3D086C0F}|Social Media\\Social Media.csproj|solutionrelative:social media\\inbox.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE8D2473-15A4-4CB8-9800-92BB3D086C0F}|Social Media\\Social Media.csproj|F:\\University\\Semester 5\\C#\\Final\\Project\\Social Media\\social media\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE8D2473-15A4-4CB8-9800-92BB3D086C0F}|Social Media\\Social Media.csproj|solutionrelative:social media\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE8D2473-15A4-4CB8-9800-92BB3D086C0F}|Social Media\\Social Media.csproj|F:\\University\\Semester 5\\C#\\Final\\Project\\Social Media\\social media\\homeframe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE8D2473-15A4-4CB8-9800-92BB3D086C0F}|Social Media\\Social Media.csproj|solutionrelative:social media\\homeframe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Inbox.cs",
+              "DocumentMoniker": "F:\\University\\Semester 5\\C#\\Final\\Project\\Social Media\\Social Media\\Inbox.cs",
+              "RelativeDocumentMoniker": "Social Media\\Inbox.cs",
+              "ToolTip": "F:\\University\\Semester 5\\C#\\Final\\Project\\Social Media\\Social Media\\Inbox.cs",
+              "RelativeToolTip": "Social Media\\Inbox.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-30T02:13:04.087Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Inbox.Designer.cs",
+              "DocumentMoniker": "F:\\University\\Semester 5\\C#\\Final\\Project\\Social Media\\Social Media\\Inbox.Designer.cs",
+              "RelativeDocumentMoniker": "Social Media\\Inbox.Designer.cs",
+              "ToolTip": "F:\\University\\Semester 5\\C#\\Final\\Project\\Social Media\\Social Media\\Inbox.Designer.cs",
+              "RelativeToolTip": "Social Media\\Inbox.Designer.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAAAMgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-30T02:13:32.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Inbox.cs [Design]",
+              "DocumentMoniker": "F:\\University\\Semester 5\\C#\\Final\\Project\\Social Media\\Social Media\\Inbox.cs",
+              "RelativeDocumentMoniker": "Social Media\\Inbox.cs",
+              "ToolTip": "F:\\University\\Semester 5\\C#\\Final\\Project\\Social Media\\Social Media\\Inbox.cs [Design]",
+              "RelativeToolTip": "Social Media\\Inbox.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-28T07:28:54.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeFrame.cs",
+              "DocumentMoniker": "F:\\University\\Semester 5\\C#\\Final\\Project\\Social Media\\Social Media\\HomeFrame.cs",
+              "RelativeDocumentMoniker": "Social Media\\HomeFrame.cs",
+              "ToolTip": "F:\\University\\Semester 5\\C#\\Final\\Project\\Social Media\\Social Media\\HomeFrame.cs",
+              "RelativeToolTip": "Social Media\\HomeFrame.cs",
+              "ViewState": "AgIAANwAAAAAAAAAAAAwwPIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-30T02:17:27.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeFrame.Designer.cs",
+              "DocumentMoniker": "F:\\University\\Semester 5\\C#\\Final\\Project\\Social Media\\Social Media\\HomeFrame.Designer.cs",
+              "RelativeDocumentMoniker": "Social Media\\HomeFrame.Designer.cs",
+              "ToolTip": "F:\\University\\Semester 5\\C#\\Final\\Project\\Social Media\\Social Media\\HomeFrame.Designer.cs",
+              "RelativeToolTip": "Social Media\\HomeFrame.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-28T04:27:12.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeFrame.cs [Design]",
+              "DocumentMoniker": "F:\\University\\Semester 5\\C#\\Final\\Project\\Social Media\\Social Media\\HomeFrame.cs",
+              "RelativeDocumentMoniker": "Social Media\\HomeFrame.cs",
+              "ToolTip": "F:\\University\\Semester 5\\C#\\Final\\Project\\Social Media\\Social Media\\HomeFrame.cs [Design]",
+              "RelativeToolTip": "Social Media\\HomeFrame.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-13T19:23:15.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\University\\Semester 5\\C#\\Final\\Project\\Social Media\\Social Media\\Program.cs",
+              "RelativeDocumentMoniker": "Social Media\\Program.cs",
+              "ToolTip": "F:\\University\\Semester 5\\C#\\Final\\Project\\Social Media\\Social Media\\Program.cs",
+              "RelativeToolTip": "Social Media\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-28T08:26:22.069Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

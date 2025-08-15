@@ -1,0 +1,50 @@
+SYSTEM user: 
+
+CREATE USER admin IDENTIFIED BY admin;
+GRANT UNLIMITED TABLESPACE TO admin;
+GRANT CREATE TABLE, CREATE SEQUENCE, CREATE VIEW TO admin;
+
+CREATE USER cashier IDENTIFIED BY cashier;
+CREATE USER driver IDENTIFIED BY driver;
+CREATE USER supervisor IDENTIFIED BY supervisor;
+CREATE USER report IDENTIFIED BY report;
+CREATE USER analyst IDENTIFIED BY analyst;
+
+CREATE ROLE cashier_role;
+CREATE ROLE driver_role;
+CREATE ROLE supervisor_role;
+CREATE ROLE report_role;
+CREATE ROLE analyst_role;
+
+GRANT cashier_role TO cashier;
+GRANT driver_role TO driver;
+GRANT supervisor_role TO supervisor;
+GRANT report_role TO report;
+GRANT analyst_role TO analyst;
+
+=================================================================
+
+
+ADMIN user: 
+
+
+GRANT SELECT, INSERT ON admin.TICKET TO cashier_role;
+GRANT SELECT, INSERT ON admin.TRANSACTION TO cashier_role;
+GRANT SELECT, INSERT ON admin.PASSENGER TO cashier_role;
+
+GRANT SELECT ON admin.BUS TO driver_role;
+GRANT SELECT ON admin.ROUTE TO driver_role;
+
+GRANT SELECT ON admin.BUS TO supervisor_role;
+GRANT SELECT ON admin.ROUTE TO supervisor_role;
+
+
+GRANT SELECT ON admin.TICKET TO report_role;
+GRANT SELECT ON admin.TRANSACTION TO report_role;
+GRANT SELECT ON admin.PASSENGER TO report_role;
+GRANT SELECT ON admin.BUS TO report_role;
+GRANT SELECT ON admin.ROUTE TO report_role;
+
+GRANT SELECT, INSERT, UPDATE, DELETE ON admin.TICKET TO analyst_role;
+
+
